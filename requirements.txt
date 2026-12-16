@@ -13,3 +13,5 @@ python-multipart>=0.0.18
 pydantic-settings>=2,<3
 asyncpg>=0.29,<1
 ruff>=0.9,<1
+
+greenlet
